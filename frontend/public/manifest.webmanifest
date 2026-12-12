@@ -1,0 +1,15 @@
+{
+  "name": "AI CyberShield",
+  "short_name": "CyberShield",
+  "description": "AI-powered SIEM and intelligent SOC automation platform",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070C1A",
+  "theme_color": "#070C1A",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

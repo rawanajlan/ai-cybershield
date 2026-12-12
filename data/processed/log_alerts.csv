@@ -1,0 +1,96 @@
+source,alert_id,rule,title,verdict,severity,src,count,window_s,users,first_line,fire_line,mitre
+openssh,LOG-00001,REVERSE_DNS_MISMATCH,Reverse-DNS mismatch (possible break-in attempt),suspicious,medium,173.234.31.186,1,60,,1,1,T1595 Active Scanning
+openssh,LOG-00002,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,112.95.230.3,10,60,pgadmin;root,34,64,T1110.001 Brute Force: Password Guessing
+openssh,LOG-00003,SSH_SCAN,SSH service probe / banner scan,suspicious,medium,123.235.32.19,1,60,,124,139,T1046 Network Service Discovery
+openssh,LOG-00004,SSH_SCAN,SSH service probe / banner scan,suspicious,medium,177.79.82.136,1,60,,140,140,T1046 Network Service Discovery
+openssh,LOG-00005,REVERSE_DNS_MISMATCH,Reverse-DNS mismatch (possible break-in attempt),suspicious,medium,191.210.223.172,1,60,,147,147,T1595 Active Scanning
+openssh,LOG-00006,SSH_SCAN,SSH service probe / banner scan,suspicious,medium,195.154.37.122,1,60,,151,151,T1046 Network Service Discovery
+openssh,LOG-00007,REVERSE_DNS_MISMATCH,Reverse-DNS mismatch (possible break-in attempt),suspicious,medium,195.154.37.122,1,60,,151,152,T1595 Active Scanning
+openssh,LOG-00008,SSH_SCAN,SSH service probe / banner scan,suspicious,medium,103.207.39.165,1,60,,170,170,T1046 Network Service Discovery
+openssh,LOG-00009,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,5.188.10.180,10,60,0;0101;1234;admin,185,220,T1110.001 Brute Force: Password Guessing
+openssh,LOG-00010,PASSWORD_SPRAY,Username enumeration / password spraying,malicious,high,5.188.10.180,5,300,0;0101;1234;admin;default,207,246,T1110.003 Brute Force: Password Spraying
+openssh,LOG-00011,SSH_SCAN,SSH service probe / banner scan,suspicious,medium,5.188.10.180,1,60,,236,265,T1046 Network Service Discovery
+openssh,LOG-00012,SSH_SCAN,SSH service probe / banner scan,suspicious,medium,103.207.39.212,1,60,,266,266,T1046 Network Service Discovery
+openssh,LOG-00013,SSH_SCAN,SSH service probe / banner scan,suspicious,medium,188.132.244.89,1,60,,295,295,T1046 Network Service Discovery
+openssh,LOG-00014,PASSWORD_SPRAY,Username enumeration / password spraying,malicious,high,103.99.0.122,5,300,1234;admin;root;support;user,342,365,T1110.003 Brute Force: Password Spraying
+openssh,LOG-00015,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,103.99.0.122,10,60,1234;admin;anonymous;root;support;ubnt;user;uucp,351,397,T1110.001 Brute Force: Password Guessing
+openssh,LOG-00016,REVERSE_DNS_MISMATCH,Reverse-DNS mismatch (possible break-in attempt),suspicious,medium,187.141.143.180,1,60,,517,517,T1595 Active Scanning
+openssh,LOG-00017,SSH_SCAN,SSH service probe / banner scan,suspicious,medium,185.190.58.151,1,60,,475,551,T1046 Network Service Discovery
+openssh,LOG-00018,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,187.141.143.180,10,60,root,517,561,T1110.001 Brute Force: Password Guessing
+openssh,LOG-00019,PASSWORD_SPRAY,Username enumeration / password spraying,malicious,high,187.141.143.180,5,300,butter;eoor;oracle;redhat;root,691,730,T1110.003 Brute Force: Password Spraying
+openssh,LOG-00020,SSH_SCAN,SSH service probe / banner scan,suspicious,medium,103.207.39.16,1,60,,821,821,T1046 Network Service Discovery
+openssh,LOG-00021,SSH_SCAN,SSH service probe / banner scan,suspicious,medium,181.214.87.4,1,60,,966,970,T1046 Network Service Discovery
+openssh,LOG-00022,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,183.62.140.253,10,60,dff;root;zhangyan,1020,1053,T1110.001 Brute Force: Password Guessing
+openssh,LOG-00023,PASSWORD_SPRAY,Username enumeration / password spraying,malicious,high,183.62.140.253,5,300,dff;oracle;root;test;zhangyan,1104,1143,T1110.003 Brute Force: Password Spraying
+openssh,LOG-00024,PASSWORD_SPRAY,Username enumeration / password spraying,malicious,high,103.99.0.122,5,300,1234;admin;root;support;user,1840,1873,T1110.003 Brute Force: Password Spraying
+openssh,LOG-00025,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,103.99.0.122,10,60,1234;admin;anonymous;root;support;ubnt;user;uucp,1854,1930,T1110.001 Brute Force: Password Guessing
+linux,LOG-00001,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,220-135-151-1.hinet-ip.hinet.net,10,60,root,4,13,T1110.001 Brute Force: Password Guessing
+linux,LOG-00002,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,218.188.2.4,10,60,,20,38,T1110.001 Brute Force: Password Guessing
+linux,LOG-00003,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,061092085098.ctinets.com,10,60,,44,62,T1110.001 Brute Force: Password Guessing
+linux,LOG-00004,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,adsl-70-242-75-179.dsl.ksc2mo.swbell.net,10,60,,102,120,T1110.001 Brute Force: Password Guessing
+linux,LOG-00005,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,82.252.162.81,10,10,,121,130,T1046 Network Service Discovery
+linux,LOG-00006,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,222.33.90.199,10,10,,150,159,T1046 Network Service Discovery
+linux,LOG-00007,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,65.166.159.14,10,60,,169,187,T1110.001 Brute Force: Password Guessing
+linux,LOG-00008,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,n219076184117.netvigator.com,10,60,root,199,208,T1110.001 Brute Force: Password Guessing
+linux,LOG-00009,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,ip-216-69-169-168.ip.secureserver.net,10,60,,228,246,T1110.001 Brute Force: Password Guessing
+linux,LOG-00010,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,210.245.165.136,10,10,,247,256,T1046 Network Service Discovery
+linux,LOG-00011,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,209.152.168.249,10,60,guest,270,279,T1110.001 Brute Force: Password Guessing
+linux,LOG-00012,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,218.69.108.57,10,10,,301,310,T1046 Network Service Discovery
+linux,LOG-00013,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,massive.merukuru.org,10,60,,320,338,T1110.001 Brute Force: Password Guessing
+linux,LOG-00014,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,210.118.170.95,10,10,,339,348,T1046 Network Service Discovery
+linux,LOG-00015,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,211.167.68.59,10,10,,357,366,T1046 Network Service Discovery
+linux,LOG-00016,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,62-192-102-94.dsl.easynet.nl,10,60,root,402,411,T1110.001 Brute Force: Password Guessing
+linux,LOG-00017,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,61.74.96.178,10,10,,422,431,T1046 Network Service Discovery
+linux,LOG-00018,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,csnsu.nsuok.edu,10,60,root,450,459,T1110.001 Brute Force: Password Guessing
+linux,LOG-00019,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,208.62.55.75,10,10,,460,469,T1046 Network Service Discovery
+linux,LOG-00020,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,h64-187-1-131.gtconnect.net,10,60,root,483,492,T1110.001 Brute Force: Password Guessing
+linux,LOG-00021,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,60.30.224.116,10,60,root,524,533,T1110.001 Brute Force: Password Guessing
+linux,LOG-00022,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,163.27.187.39,10,60,,539,548,T1110.001 Brute Force: Password Guessing
+linux,LOG-00023,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,60.30.224.116,10,60,root,605,614,T1110.001 Brute Force: Password Guessing
+linux,LOG-00024,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,202.82.200.188,10,10,,628,637,T1046 Network Service Discovery
+linux,LOG-00025,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,195.129.24.210,10,60,root,659,668,T1110.001 Brute Force: Password Guessing
+linux,LOG-00026,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,zummit.com,10,60,,691,709,T1110.001 Brute Force: Password Guessing
+linux,LOG-00027,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,203.101.45.59,10,10,,718,727,T1046 Network Service Discovery
+linux,LOG-00028,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,62.99.164.82,10,10,,741,750,T1046 Network Service Discovery
+linux,LOG-00029,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,63.197.98.106,10,10,,772,781,T1046 Network Service Discovery
+linux,LOG-00030,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,220.117.241.87,10,60,root,795,804,T1110.001 Brute Force: Password Guessing
+linux,LOG-00031,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,211.72.2.106,10,10,,823,832,T1046 Network Service Discovery
+linux,LOG-00032,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,211.72.151.162,10,10,,856,865,T1046 Network Service Discovery
+linux,LOG-00033,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,202.82.200.188,10,10,,917,926,T1046 Network Service Discovery
+linux,LOG-00034,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,221.4.102.93,10,10,,929,938,T1046 Network Service Discovery
+linux,LOG-00035,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,211.57.88.250,10,10,,962,971,T1046 Network Service Discovery
+linux,LOG-00036,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,211.167.68.59,10,10,,985,994,T1046 Network Service Discovery
+linux,LOG-00037,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,81.171.220.226,10,10,,1003,1012,T1046 Network Service Discovery
+linux,LOG-00038,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,p15105218.pureserver.info,10,60,root,1026,1035,T1110.001 Brute Force: Password Guessing
+linux,LOG-00039,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,206.196.21.129,10,10,,1036,1045,T1046 Network Service Discovery
+linux,LOG-00040,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,217.187.83.139,10,10,,1059,1068,T1046 Network Service Discovery
+linux,LOG-00041,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,82.83.227.67,10,10,,1090,1099,T1046 Network Service Discovery
+linux,LOG-00042,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,220.94.205.45,10,10,,1113,1122,T1046 Network Service Discovery
+linux,LOG-00043,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,150.183.249.110,10,60,root,1136,1145,T1110.001 Brute Force: Password Guessing
+linux,LOG-00044,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,211.214.161.141,10,60,root,1216,1225,T1110.001 Brute Force: Password Guessing
+linux,LOG-00045,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,82.77.200.128,10,60,root,1226,1235,T1110.001 Brute Force: Password Guessing
+linux,LOG-00046,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,211.137.205.253,10,60,root,1244,1253,T1110.001 Brute Force: Password Guessing
+linux,LOG-00047,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,68.143.156.89.nw.nuvox.net,10,60,root,1259,1268,T1110.001 Brute Force: Password Guessing
+linux,LOG-00048,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,c51471f2c.cable.wanadoo.nl,10,60,root,1293,1302,T1110.001 Brute Force: Password Guessing
+linux,LOG-00049,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,211.107.232.1,10,10,,1308,1317,T1046 Network Service Discovery
+linux,LOG-00050,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,212.65.68.82,10,10,,1335,1344,T1046 Network Service Discovery
+linux,LOG-00051,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,83.116.207.11,10,10,,1368,1377,T1046 Network Service Discovery
+linux,LOG-00052,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,218.146.61.230,10,10,,1398,1407,T1046 Network Service Discovery
+linux,LOG-00053,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,207.30.238.8,10,10,,1440,1449,T1046 Network Service Discovery
+linux,LOG-00054,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,207.30.238.8,10,10,,1456,1465,T1046 Network Service Discovery
+linux,LOG-00055,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,203.101.45.59,10,10,,1479,1488,T1046 Network Service Discovery
+linux,LOG-00056,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,82.68.222.194,10,10,,1502,1511,T1046 Network Service Discovery
+linux,LOG-00057,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,82.68.222.195,10,10,,1525,1534,T1046 Network Service Discovery
+linux,LOG-00058,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,211.72.151.162,10,10,,1548,1557,T1046 Network Service Discovery
+linux,LOG-00059,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,211-76-104-65.ebix.net.tw,10,60,,1575,1593,T1110.001 Brute Force: Password Guessing
+linux,LOG-00060,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,202.181.236.180,10,60,root,1599,1608,T1110.001 Brute Force: Password Guessing
+linux,LOG-00061,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,216.12.111.241,10,10,,1633,1642,T1046 Network Service Discovery
+linux,LOG-00062,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,211.42.188.206,10,10,,1663,1672,T1046 Network Service Discovery
+linux,LOG-00063,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,67.95.49.172,10,10,,1686,1695,T1046 Network Service Discovery
+linux,LOG-00064,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,211.9.58.217,10,60,root,1715,1724,T1110.001 Brute Force: Password Guessing
+linux,LOG-00065,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,84.102.20.2,10,10,,1725,1734,T1046 Network Service Discovery
+linux,LOG-00066,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,211.107.232.1,10,10,,1763,1772,T1046 Network Service Discovery
+linux,LOG-00067,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,206.47.209.10,10,10,,1787,1796,T1046 Network Service Discovery
+linux,LOG-00068,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,217.187.83.50,10,10,,1832,1841,T1046 Network Service Discovery
+linux,LOG-00069,CONNECTION_BURST,Connection burst (possible service scan),suspicious,medium,172.181.208.156,10,10,,1856,1865,T1046 Network Service Discovery
+linux,LOG-00070,SSH_BRUTE_FORCE,Brute-force login attempt,malicious,high,207.243.167.114,10,60,root,1879,1888,T1110.001 Brute Force: Password Guessing
